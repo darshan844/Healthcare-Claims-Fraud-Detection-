@@ -1,0 +1,34 @@
+======================================================================
+HEALTHCARE CLAIMS FRAUD DETECTION — SUMMARY REPORT
+======================================================================
+
+Total claims processed:            10,500
+Total providers analyzed:             216
+
+Risk Level Distribution:
+  HIGH risk providers:                  1
+  MEDIUM risk providers:               21
+  LOW risk providers:                 194
+
+Total billed amount at risk:   $  3,726,825.90
+Model precision estimate:              72.73%
+
+----------------------------------------------------------------------
+TOP 10 HIGHEST-RISK PROVIDERS
+----------------------------------------------------------------------
+Provider ID             Score     Risk         Billed   Claims
+----------------------------------------------------------------------
+P-FRAUD-SUPERBILLER      93.5     HIGH $   214,266.20       85
+P-FRAUD-WEEKEND-3        69.1   MEDIUM $   276,211.96       77
+P-FRAUD-WEEKEND-1        67.5   MEDIUM $   266,888.22       71
+P-FRAUD-WEEKEND-2        66.8   MEDIUM $   266,885.63       60
+P-FRAUD-INFLATE-3        64.0   MEDIUM $   354,094.88       30
+P-SHOP-00                60.0   MEDIUM $     1,961.54        1
+P-FRAUD-INFLATE-1        56.9   MEDIUM $   373,904.50       38
+P-FRAUD-INFLATE-4        56.8   MEDIUM $   519,525.14       45
+P-FRAUD-INFLATE-5        53.9   MEDIUM $   480,815.75       45
+P-SHOP-01                52.6   MEDIUM $     1,272.96        1
+
+======================================================================
+END OF REPORT
+======================================================================
